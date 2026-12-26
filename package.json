@@ -1,13 +1,13 @@
 {
-  "name": "scratch-blocks",
+  "name": "@failfish-studio/scratch-blocks",
   "version": "0.1.0",
-  "description": "TurboWarp's fork of scratch-blocks",
-  "author": "TurboWarp",
+  "description": "failfish Studio's fork of scratch-blocks",
+  "author": "failfish Studio",
   "license": "GPL-3.0",
-  "homepage": "https://github.com/TurboWarp/scratch-blocks#readme",
+  "homepage": "https://failfish-studio.github.io/scratch-blocks",
   "repository": {
     "type": "git",
-    "url": "https://github.com/TurboWarp/scratch-blocks.git"
+    "url": "https://github.com/failfish-Studio/scratch-blocks.git"
   },
   "main": "./vertical.js",
   "scripts": {
